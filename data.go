@@ -1,4 +1,4 @@
-package core
+package langextract
 
 import "github.com/google/uuid"
 

@@ -1,5 +1,5 @@
 // Package core defines the fundamental types and interfaces for langextract.
-package core
+package langextract
 
 // AlignmentStatus describes how well an extraction was grounded to source text.
 type AlignmentStatus int

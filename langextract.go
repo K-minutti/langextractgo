@@ -7,8 +7,6 @@ package langextract
 
 import (
 	"context"
-
-	"github.com/K-minutti/langextractgo/core"
 )
 
 // Options configures the extraction pipeline.
@@ -20,7 +18,7 @@ type Options struct {
 	APIKey string
 
 	// FormatType controls whether LLM output is JSON or YAML.
-	FormatType *core.FormatType
+	FormatType *FormatType
 
 	// MaxCharBuffer is the maximum characters per chunk. 0 means auto.
 	MaxCharBuffer int
@@ -63,9 +61,9 @@ func Extract(
 	ctx context.Context,
 	text string,
 	promptDescription string,
-	examples []core.ExampleData,
+	examples []ExampleData,
 	opts *Options,
-) (*core.AnnotatedDocument, error) {
+) (*AnnotatedDocument, error) {
 	// TODO: implement extraction pipeline
 	return nil, nil
 }
@@ -73,11 +71,11 @@ func Extract(
 // ExtractDocuments runs the extraction pipeline on multiple documents.
 func ExtractDocuments(
 	ctx context.Context,
-	documents []core.Document,
+	documents []Document,
 	promptDescription string,
-	examples []core.ExampleData,
+	examples []ExampleData,
 	opts *Options,
-) ([]core.AnnotatedDocument, error) {
+) ([]AnnotatedDocument, error) {
 	// TODO: implement extraction pipeline
 	return nil, nil
 }

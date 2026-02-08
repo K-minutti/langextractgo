@@ -1,4 +1,4 @@
-package core
+package langextract
 
 // Constraint represents a controlled-generation constraint for an LLM provider.
 type Constraint struct {
